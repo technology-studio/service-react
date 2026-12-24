@@ -57,7 +57,7 @@
     "@txo/tsconfig-cjs": "^2.0.0",
     "@types/jest": "^29.5.14",
     "@types/lodash.get": "^4.4.9",
-    "@types/react": "^18.3.31",
+    "@types/react": "^18.3.32",
     "@types/react-dom": "^18.3.7",
     "concurrently": "^9.2.5",
     "eslint-config-txo-package-react": "^1.0.26",
@@ -74,6 +74,6 @@
     "typescript": "^5.9.3"
   },
   "resolutions": {
-    "@types/react": "^18.3.31"
+    "@types/react": "^18.3.32"
   }
 }
